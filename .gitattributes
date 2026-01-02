@@ -1,0 +1,35 @@
+# 设置默认行为，自动处理行尾符
+* text=auto
+
+# 明确指定文本文件使用 LF（Unix 风格）
+*.cpp text eol=lf
+*.h text eol=lf
+*.hpp text eol=lf
+*.c text eol=lf
+*.md text eol=lf
+*.txt text eol=lf
+CMakeLists.txt text eol=lf
+Makefile text eol=lf
+.gitignore text eol=lf
+.gitattributes text eol=lf
+LICENSE text eol=lf
+
+# 二进制文件
+*.exe binary
+*.o binary
+*.obj binary
+*.a binary
+*.lib binary
+*.dll binary
+*.so binary
+*.dylib binary
+*.day binary
+*.lc1 binary
+*.lc5 binary
+*.zip binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.ico binary
+

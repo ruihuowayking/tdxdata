@@ -1,0 +1,76 @@
+# 编译产物
+*.exe
+*.o
+*.obj
+*.a
+*.lib
+*.dll
+*.so
+*.dylib
+
+# 构建目录
+build/
+Build/
+BUILD/
+cmake-build-*/
+out/
+bin/
+lib/
+
+# IDE相关
+.vs/
+.vscode/
+.idea/
+*.suo
+*.user
+*.sdf
+*.opensdf
+*.db
+*.opendb
+
+# 测试文件和临时文件
+test/
+*.log
+*.tmp
+*.swp
+*~
+*.bak
+
+# Python相关（如果存在）
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+pytdx/
+*.py
+
+# 数据文件
+*.day
+*.lc1
+*.lc5
+*.csv
+*.zip
+
+# 操作系统相关
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# CMake相关
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+*.cmake
+!CMakeLists.txt
+
+# 其他
+*.orig
+*.rej
+
